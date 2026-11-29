@@ -1,0 +1,13 @@
+{
+    "geode": "4.0.0",
+    "gd": {
+        "win": "2.2091",
+        "mac": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "custom.web_vm_triggers",
+    "name": "Web & VM Triggers",
+    "version": "v1.0.0",
+    "developer": "VibeCoder",
+    "description": "Adds HTTPS Browser and VirtualBox VM triggers to Geometry Dash."
+}
